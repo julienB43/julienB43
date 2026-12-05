@@ -3,9 +3,9 @@
 Data Science engineer, graduated from ISAE-Supaero. I like building software that people actually use, and applying data science where it helps.
 
 - 🔭 Currently: sharpening my TypeScript and shipping side projects
-- 🌱 Interested in: open source (openathlete, presenton) and data science "for the people"
+- 🌱 Interested in: open source (openathlete, presenton) and data science
 - 🐍 Daily drivers: Python, TypeScript, Java
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · your.email@example.com
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/julien-berndt-158b571a8/)
 
 <br/>
 
